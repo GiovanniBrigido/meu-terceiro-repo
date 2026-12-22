@@ -14,3 +14,7 @@ Obrigado pelo interesse em contribuir com este projeto!
 - Mantenha o código e a documentação simples e objetivos.
 - Respeite o estilo já usado no projeto.
 - Seja cordial nas discussões e revisões.
+
+## Como reportar problemas
+
+Abra uma issue descrevendo o que aconteceu, o que era esperado e os passos para reproduzir.
